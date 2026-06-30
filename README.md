@@ -112,12 +112,7 @@ The app will open in your browser at `http://localhost:8501`.
 | Test Accuracy       | 93.83%  |
  
 ---
- 
-## 🙏 Acknowledgements
- 
-Special thanks to my mentors and [Innomatics Research Labs](https://www.linkedin.com/company/innomatics-research-labs/) for the guidance and learning environment that made this project possible.
- 
----
+
  
 ## 📬 Connect
  
